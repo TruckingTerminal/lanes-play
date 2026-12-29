@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "n": 1,
+   "file": "lanes-school-01.mp4",
+   "poster": "lanes-school-01.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 2,
+   "file": "lanes-school-02.mp4",
+   "poster": "lanes-school-02.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 3,
+   "file": "lanes-school-03.mp4",
+   "poster": "lanes-school-03.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 4,
+   "file": "lanes-school-04.mp4",
+   "poster": "lanes-school-04.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 5,
+   "file": "lanes-school-05.mp4",
+   "poster": "lanes-school-05.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 6,
+   "file": "lanes-school-06.mp4",
+   "poster": "lanes-school-06.jpg",
+   "seconds": 134.4
+  },
+  {
+   "n": 7,
+   "file": "lanes-school-07.mp4",
+   "poster": "lanes-school-07.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 8,
+   "file": "lanes-school-08.mp4",
+   "poster": "lanes-school-08.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 10,
+   "file": "lanes-school-10.mp4",
+   "poster": "lanes-school-10.jpg",
+   "seconds": 129.6
+  },
+  {
+   "n": 14,
+   "file": "lanes-school-14.mp4",
+   "poster": "lanes-school-14.jpg",
+   "seconds": 129.6
+  }
+ ]
+}
